@@ -57,5 +57,10 @@ namespace EarbudExplorer.Models
         // through the EarbudFeature junction table.
         public ICollection<EarbudFeature> EarbudFeatures { get; set; }
             = new List<EarbudFeature>();
+
+        // Community ratings submitted by users.
+        public ICollection<Rating> Ratings { get; set; }
+            = new List<Rating>();
+
     }
 }

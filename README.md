@@ -8,8 +8,8 @@ and explore earbuds based on their brands, prices, and features.
 
 ## Project Documentation
 
-- [Project Proposal](Documents/Project Proposal.pdf)
-- [UML Class Diagram](Documents/UML Diagram.pdf)
+- [Project Proposal](Documents/Project_Proposal.pdf)
+- [UML Class Diagram](Documents/UML_Diagram.pdf)
 
 ## Features
 

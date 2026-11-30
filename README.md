@@ -6,6 +6,11 @@ We're gonna sniff your packets bro.
 Earbud Explorer is a website that allows users to search, filter,
 and explore earbuds based on their brands, prices, and features.
 
+## Project Documentation
+
+- [Project Proposal](Documents/Project Proposal.pdf)
+- [UML Class Diagram](Documents/UML Diagram.pdf)
+
 ## Features
 
 - Search earbuds by name.

@@ -478,3 +478,24 @@ hr {
 [data-bs-theme="dark"] .text-danger {
     color: var(--danger-text) !important;
 }
+
+.rating-stars {
+    display: inline-flex;
+    gap: 2px;
+    user-select: none;
+}
+
+.rating-star {
+    font-size: 1.6rem;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.15s;
+}
+
+.rating-star.filled {
+    color: #f5b301;
+}
+
+.rating-star:hover {
+    color: #ffc93c;
+}

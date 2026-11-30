@@ -117,6 +117,38 @@ namespace Packet_Sniffers.Migrations
                     b.ToTable("Features");
                 });
 
+            modelBuilder.Entity("EarbudExplorer.Models.Rating", b =>
+                {
+                    b.Property<int>("RatingId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("TEXT");
+
+                    b.Property<int>("EarbudId")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<DateTime?>("UpdatedAt")
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<int>("Value")
+                        .HasColumnType("INTEGER");
+
+                    b.HasKey("RatingId");
+
+                    b.HasIndex("UserId");
+
+                    b.HasIndex("EarbudId", "UserId")
+                        .IsUnique();
+
+                    b.ToTable("Ratings");
+                });
+
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
                 {
                     b.Property<string>("Id")
@@ -343,6 +375,25 @@ namespace Packet_Sniffers.Migrations
                     b.Navigation("Feature");
                 });
 
+            modelBuilder.Entity("EarbudExplorer.Models.Rating", b =>
+                {
+                    b.HasOne("EarbudExplorer.Models.Earbud", "Earbud")
+                        .WithMany("Ratings")
+                        .HasForeignKey("EarbudId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("Microsoft.AspNetCore.Identity.IdentityUser", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Earbud");
+
+                    b.Navigation("User");
+                });
+
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRoleClaim<string>", b =>
                 {
                     b.HasOne("Microsoft.AspNetCore.Identity.IdentityRole", null)
@@ -402,6 +453,8 @@ namespace Packet_Sniffers.Migrations
             modelBuilder.Entity("EarbudExplorer.Models.Earbud", b =>
                 {
                     b.Navigation("EarbudFeatures");
+
+                    b.Navigation("Ratings");
                 });
 
             modelBuilder.Entity("EarbudExplorer.Models.Feature", b =>

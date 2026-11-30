@@ -2,14 +2,17 @@
 # Packet-Sniffers
 We're gonna sniff your packets bro.
 
+
 ## Earbud Explorer
 Earbud Explorer is a website that allows users to search, filter,
 and explore earbuds based on their brands, prices, and features.
+
 
 ## Project Documentation
 
 - [Project Proposal](Documents/Project_Proposal.pdf)
 - [UML Class Diagram](Documents/UML_Diagram.pdf)
+
 
 ## Features
 
@@ -25,6 +28,7 @@ and explore earbuds based on their brands, prices, and features.
 - Light mode, dark mode, and automatic system theme detection.
 - Responsive blue and white website design.
 
+
 ## Technologies Used
 
 - C#
@@ -38,6 +42,7 @@ and explore earbuds based on their brands, prices, and features.
 - AJAX
 - Bootstrap
 - REST API
+
 
 ## Generating Database and Running Website
 
@@ -74,6 +79,7 @@ Run the website:
 dotnet watch
 ```
 
+
 ## Authentication
 
 ASP.NET Core Identity is used to manage user accounts
@@ -91,6 +97,7 @@ and delete earbuds through the API.
 Password recovery and email verification require
 a configured email service.
 
+
 ## Website Themes
 
 The website supports three theme settings:
@@ -105,6 +112,7 @@ operating system appearance.
 Theme preferences are stored locally in the browser.
 Theme colors are managed using CSS variables in site.css.
 
+
 ## REST API
 
 | Method | Endpoint | Purpose |
@@ -116,6 +124,7 @@ Theme colors are managed using CSS variables in site.css.
 | DELETE | /api/earbuds/{id} | Delete an earbud |
 
 POST, PUT, and DELETE requests require admin authorization.
+
 
 ## Our Packages
 
@@ -130,6 +139,7 @@ POST, PUT, and DELETE requests require admin authorization.
 | Microsoft.EntityFrameworkCore.Tools | 10.0.14 | Provides tools for database migrations and updates |
 | Microsoft.VisualStudio.Web.CodeGeneration.Design | 10.x | Provides scaffolding tools for ASP.NET Core pages |
 
+
 ## Development Tools
 
 | Tool | Purpose |
@@ -138,3 +148,8 @@ POST, PUT, and DELETE requests require admin authorization.
 | dotnet-aspnet-codegenerator | Scaffolds ASP.NET Core Identity pages |
 | Visual Studio Code | Development environment |
 | Git/GitHub | Version control and collaboration |
+
+
+## AI Disclosure
+
+Our team used ChatGPT to review our proposal against the project requirements and improve the organization and clarity of our ideas. It helped us better understand how to structure our data model, including the many-to-many relationship between earbuds and features, and how our planned functionality connects to the project requirements. Our team will review, understand, and be responsible for all final design and implementation decisions.

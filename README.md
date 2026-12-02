@@ -64,7 +64,7 @@ dotnet tool install --global dotnet-ef --version "10.*"
 Drop the database if it's already created:
 
 ```bash
-dotnet ef database update
+dotnet ef database drop
 ```
 
 Generate and update the database:

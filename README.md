@@ -61,6 +61,12 @@ Install the Entity Framework CLI tool if not already installed:
 dotnet tool install --global dotnet-ef --version "10.*"
 ```
 
+Drop the database if it's already created:
+
+```bash
+dotnet ef database update
+```
+
 Generate and update the database:
 
 ```bash
